@@ -1,0 +1,127 @@
+body {
+  background-color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ToDo-List {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  max-width: 600px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+h1 {
+  text-align: center;
+  font-size: 4rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+button {
+  font-size: 1.4em;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.Add-Button {
+  background-color: #17bd3d;
+}
+.Add-Button:hover {
+  background-color: #13a233;
+}
+.Delete-Button {
+  background-color: #e74c3c;
+}
+.Delete-Button:hover {
+  background-color: #c0392b;
+}
+.Edit-Button {
+  background-color: blue;
+}
+.Edit-Button:hover {
+  background-color: darkblue;
+}
+input[type="text"] {
+  font-size: 1.7em;
+  padding: 10px;
+  width: 75%;
+  border: 2px solid #060000;
+  border-radius: 5px;
+  color: #333;
+}
+ol {
+  padding: 0
+}
+li {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: grey;
+  margin-bottom: 10px;
+  border: 3px solid #060000;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text {
+  flex: 1;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  text-align: left;
+}
+.Delete-Button, .Edit-Button {
+  padding: 8px 12px;
+  font-size: 1.4 rem;
+  margin-left: 10px;
+}
+
+@media screen and (max-width: 600px) {
+  .ToDo-List {
+    width: 90%;
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 3rem;
+  }
+  
+  input[type="text"] {
+    width: 60%;
+    font-size: 1.5em;
+  }
+  
+  button {
+    font-size: 1.5em;
+    padding: 8px 16px;
+  }
+  
+  li {
+    font-size: 1.5rem;
+    padding: 10px;
+  }
+  
+  .Delete-Button, .Edit-Button {
+    font-size: 1.2rem;
+    padding: 6px 10px;
+  } 
+}
+
+
+
+
+
+
+
+
+
+
